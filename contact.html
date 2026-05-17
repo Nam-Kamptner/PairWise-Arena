@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt & Impressum | PairWise Arena</title>
+  <meta name="description" content="Kontaktformular und Impressum für PairWise Arena">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="PairWise Arena Startseite">
+    <img src="assets/logo.svg" alt="" width="44" height="44">
+    <span>PairWise Arena</span>
+  </a>
+
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+    Menü
+  </button>
+
+  <nav id="main-nav" class="site-nav" aria-label="Hauptnavigation">
+    <a href="index.html">Start</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About us & Marken</a>
+    <a href="license.html">Lizenz</a>
+    <a href="privacy.html">Datenschutz</a>
+    <a href="accessibility.html">Barrierefreiheit</a>
+    <a href="contact.html">Kontakt & Impressum</a>
+    <a href="media.html">Medien</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<h1>Kontakt & Impressum</h1>
+
+<section class="card">
+  <h2>Kontaktformular</h2>
+  <p>Das Formular ist ein Mockup. Es werden keine Daten gesendet.</p>
+  <form id="contact-form">
+    <div>
+      <label for="contact-name">Name</label>
+      <input id="contact-name" name="contact-name" autocomplete="name" required>
+    </div>
+    <div>
+      <label for="contact-email">E-Mail-Adresse</label>
+      <input id="contact-email" name="contact-email" type="email" autocomplete="email" required>
+    </div>
+    <div>
+      <label for="contact-topic">Betreff</label>
+      <input id="contact-topic" name="contact-topic" required>
+    </div>
+    <div>
+      <label for="contact-message">Nachricht</label>
+      <textarea id="contact-message" name="contact-message" rows="6" required></textarea>
+    </div>
+    <button type="submit">Demo-Nachricht senden</button>
+  </form>
+  <p id="contact-status" class="status" aria-live="polite"></p>
+</section>
+
+<section class="card">
+  <h2>Impressum</h2>
+  <p>Angaben gemäß § 24 Mediengesetz sowie fiktive Unternehmensangaben für diese Universitätsübung.</p>
+  <p><strong>Medieninhaber und Herausgeber:</strong><br>
+  PairWise Arena Software e.U.<br>
+  Musterstraße 1<br>
+  1010 Wien<br>
+  Österreich</p>
+
+  <p><strong>Kontakt:</strong><br>
+  E-Mail: office@pairwise-arena.example<br>
+  Telefon: +43 1 2345678</p>
+
+  <p><strong>Unternehmensgegenstand:</strong><br>
+  Entwicklung und Vertrieb fiktiver Turnierverwaltungssoftware.</p>
+
+
+  <p class="notice">Alle Angaben sind fiktiv und dienen ausschließlich zur universitären Übung.</p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p><strong>PairWise Arena Software e.U.</strong> – fiktives Start-up für Turnierverwaltungssoftware.</p>
+  <p>Dies ist ein fiktiver Webshop im Rahmen einer universitären Übung. Es findet kein echter Kauf statt.</p>
+  <p><a href="privacy.html">Datenschutz</a> · <a href="accessibility.html">Barrierefreiheit</a> · <a href="contact.html">Impressum</a></p>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie-Hinweis">
+  <p>Diese Demo-Website verwendet funktionale Cookies und simuliert Analyse-Cookies nur zu Übungszwecken.</p>
+  <button type="button" id="accept-cookies">Verstanden</button>
+</div>
+
+</body>
+</html>

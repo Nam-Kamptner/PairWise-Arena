@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+<title id="title">PairWise Arena Logo</title>
+<desc id="desc">Abstraktes Logo mit zwei Spielkarten und Turnierstruktur.</desc>
+
+<rect width="240" height="240" rx="46" fill="#2D1B4E"/>
+
+<circle cx="120" cy="120" r="76"
+        fill="none"
+        stroke="#3FA7D6"
+        stroke-width="10"/>
+
+<!-- Linke Karte -->
+<g transform="rotate(-8 93 109)">
+  <rect x="62" y="62" width="62" height="94" rx="12"
+        fill="#FFFFFF"
+        stroke="#3FA7D6"
+        stroke-width="7"/>
+
+  <line x1="78" y1="96" x2="102" y2="96"
+        stroke="#2D1B4E"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <line x1="78" y1="118" x2="108" y2="118"
+        stroke="#2D1B4E"
+        stroke-width="6"
+        stroke-linecap="round"/>
+</g>
+
+<!-- Rechte Karte -->
+<g transform="rotate(8 147 119)">
+  <rect x="116" y="72" width="62" height="94" rx="12"
+        fill="#FFFFFF"
+        stroke="#3FA7D6"
+        stroke-width="7"/>
+
+  <line x1="132" y1="108" x2="156" y2="108"
+        stroke="#2D1B4E"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <line x1="132" y1="130" x2="162" y2="130"
+        stroke="#2D1B4E"
+        stroke-width="6"
+        stroke-linecap="round"/>
+</g>
+
+<!-- Turnierbaum -->
+<g stroke="#3FA7D6"
+   stroke-width="7"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   fill="none">
+
+  <path d="M70 163 V181"/>
+  <path d="M120 163 V181"/>
+  <path d="M170 163 V181"/>
+
+  <path d="M70 163 H170"/>
+</g>
+
+<circle cx="70" cy="190" r="9" fill="#3FA7D6"/>
+<circle cx="120" cy="190" r="9" fill="#3FA7D6"/>
+<circle cx="170" cy="190" r="9" fill="#3FA7D6"/>
+
+</svg>

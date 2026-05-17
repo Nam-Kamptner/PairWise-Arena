@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | PairWise Arena</title>
+  <meta name="description" content="Produktpakete und Demo-Checkout für PairWise Arena">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="PairWise Arena Startseite">
+    <img src="assets/logo.svg" alt="" width="44" height="44">
+    <span>PairWise Arena</span>
+  </a>
+
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+    Menü
+  </button>
+
+  <nav id="main-nav" class="site-nav" aria-label="Hauptnavigation">
+    <a href="index.html">Start</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About us & Marken</a>
+    <a href="license.html">Lizenz</a>
+    <a href="privacy.html">Datenschutz</a>
+    <a href="accessibility.html">Barrierefreiheit</a>
+    <a href="contact.html">Kontakt & Impressum</a>
+    <a href="media.html">Medien</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<h1>Shop</h1>
+<p class="notice">Das ist ein fiktiver Webshop im Rahmen der VU Übung. Es findet kein echter Kauf statt.</p>
+
+<section class="grid" aria-label="Produktpakete">
+  <article class="card">
+    <h2>Local Night Demo</h2>
+    <p class="price">0 €</p>
+    <p>Für kleine Community-Abende oder Events mit wenigen Teilnehmer:innen.</p>
+    <ul>
+      <li>bis 8 Spieler:innen</li>
+      <li>Swiss ohne Top Cut</li>
+      <li>keine Speicherung</li>
+    </ul>
+    <button type="button" data-cart-product="Local Night Demo">In den Demo-Warenkorb</button>
+  </article>
+
+  <article class="card">
+    <h2>Arena Organizer</h2>
+    <p class="price">29,99 €</p>
+    <p>Vollversion für Community-Organisator:innen.</p>
+    <ul>
+      <li>unbegrenzte Turniere speicherbar</li>
+      <li>Pairing- und Standings exportierbar</li>
+      <li>Top-Cut Option inkl.</li>
+    </ul>
+    <button type="button" data-cart-product="Arena Organizer">In den Demo-Warenkorb</button>
+  </article>
+
+  <article class="card">
+    <h2>Store Version</h2>
+    <p class="price">79,99 €</p>
+    <p>Lizenz für lokale Stores und Community-Organisatoren.</p>
+    <ul>
+      <li>Funktionen der "Arena Organizer"-Version</li>
+      <li>mehrere Eventserien</li>
+      <li>Mehrbenutzer-Verwaltung</li>
+      <li>Turnier Einstellungen individualisierbar</li>
+    </ul>
+    <button type="button" data-cart-product="Store Version">In den Demo-Warenkorb</button>
+  </article>
+</section>
+
+<p id="cart-status" class="status" aria-live="polite"></p>
+
+<section>
+  <h2>Demo-Checkout</h2>
+  <p>Es wird ein Kaufprozess nur simuliert. Daten werden weder gespeichert noch übertragen.</p>
+  <form id="checkout-form">
+    <div>
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required>
+    </div>
+    <div>
+      <label for="email">E-Mail-Adresse</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <div>
+      <label for="plan">Produkt</label>
+      <select id="plan" name="plan">
+        <option>Local Night Demo</option>
+        <option>Arena Organizer</option>
+        <option>Store Version</option>
+      </select>
+    </div>
+    <div>
+      <label>
+        <input type="checkbox" required>
+        Ich akzeptiere die <a href="license.html">Lizenzbedingungen</a>.
+      </label>
+    </div>
+    <button type="submit">Demo-Kauf simulieren</button>
+  </form>
+  <p id="checkout-status" class="status" aria-live="polite"></p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p><strong>PairWise Arena Software e.U.</strong> – fiktives Start-up für Turnierverwaltungssoftware.</p>
+  <p>Dies ist ein fiktiver Webshop im Rahmen einer universitären Übung. Es findet kein echter Kauf statt.</p>
+  <p><a href="privacy.html">Datenschutz</a> · <a href="accessibility.html">Barrierefreiheit</a> · <a href="contact.html">Impressum</a></p>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie-Hinweis">
+  <p>Diese Demo-Website verwendet funktionale Cookies und simuliert Analyse-Cookies nur zu Übungszwecken.</p>
+  <button type="button" id="accept-cookies">Verstanden</button>
+</div>
+
+</body>
+</html>

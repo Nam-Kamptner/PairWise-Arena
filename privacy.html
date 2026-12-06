@@ -99,7 +99,7 @@
         <td>Art. 6 Abs. 1 lit. b DSGVO</td>
       </tr>
       <tr>
-        <td>Funktionaler Cookie-Hinweis</td>
+        <td>Funktionaler Cookie-Hinweis (localStorage)</td>
         <td>Merken, ob der Hinweis geschlossen wurde</td>
         <td>Art. 6 Abs. 1 lit. f DSGVO</td>
       </tr>
@@ -124,13 +124,15 @@
 
 <section class="card">
   <h2>6. Cookies</h2>
-  <p>Diese Website nutzt ein funktionales Cookie beziehungsweise localStorage-Element, das Schließen des Cookie-Hinweises zur überpüfen.</p>
+  <p>Diese Website nutzt ein funktionales localStorage-Element, um zu speichern, ob der Cookie-Hinweis geschlossen wurde.</p>
+  <p>Der Eintrag pairwise-arenaCookieNotice wird für 6 Monate gespeichert, damit der Hinweis nicht bei jedem Besuch erneut angezeigt wird.</p>
   <p>Analyse-Cookies werden nur textlich als typischer Prozess beschrieben und in dieser Demo nicht tatsächlich eingesetzt.</p>
 </section>
 
 <section class="card">
   <h2>7. Speicherdauer</h2>
-  <p>Da kein tatsächlicher Kauf oder Bestellungen durchgeführt werden, findet hier keine dauerhafte Speicherung der Daten statt. Die lokale Cookie-Hinweis-Einstellung kann im Browser gelöscht werden.</p>
+  <p>Da keine tatsächlichen Käufe, Bestellungen oder Kontaktanfragen durchgeführt werden, findet hier keine dauerhafte Speicherung der eingegebenen Daten statt.</p>
+  <p>Die lokale Cookie-Hinweis-Einstellung wird nach Ablauf von 6 Monaten beim nächsten Seitenaufruf gelöscht und kann auch vorher im Browser manuell gelöscht werden.</p>
 </section>
 
 <section class="card">
@@ -161,7 +163,7 @@
 </footer>
 
 <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie-Hinweis">
-  <p>Diese Demo-Website verwendet funktionale Cookies und simuliert Analyse-Cookies nur zu Übungszwecken.</p>
+<p>Diese Demo-Website verwendet localStorage zur Speicherung der Cookie-Hinweis-Einstellung. Analyse-Cookies werden nur zu Übungszwecken beschrieben.</p>
   <button type="button" id="accept-cookies">Verstanden</button>
 </div>
 

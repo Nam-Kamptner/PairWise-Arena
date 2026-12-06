@@ -13,13 +13,21 @@ document.addEventListener("DOMContentLoaded", () => {
   const cookieBanner = document.querySelector("#cookie-banner");
   const cookieButton = document.querySelector("#accept-cookies");
 
-  if (cookieBanner && localStorage.getItem("pairwise-arenaCookieNotice") === "accepted") {
-    cookieBanner.hidden = true;
+  const acceptedAt = Number(localStorage.getItem("pairwise-arenaCookieNotice"));
+  const expirationDate = new Date(acceptedAt);
+  expirationDate.setMonth(expirationDate.getMonth() + 6);
+
+  if (acceptedAt > 0 && Date.now() < expirationDate.getTime()) {
+    if (cookieBanner) {
+      cookieBanner.hidden = true;
+    }
+  } else {
+    localStorage.removeItem("pairwise-arenaCookieNotice");
   }
 
   if (cookieButton && cookieBanner) {
     cookieButton.addEventListener("click", () => {
-      localStorage.setItem("pairwise-arenaCookieNotice", "accepted");
+      localStorage.setItem("pairwise-arenaCookieNotice", Date.now());
       cookieBanner.hidden = true;
     });
   }

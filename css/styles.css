@@ -358,3 +358,13 @@ th {
 .grid {
   gap: .75rem;
 }
+
+.color-mark {
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(
+    to right,
+    #2D1B4E 75%,
+    #3FA7D6 75%
+  );
+}
